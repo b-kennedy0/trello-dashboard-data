@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-01T09:17:33.536Z",
+  "generatedAt": "2026-12-01T12:17:46.383Z",
   "timeZone": "Europe/London",
   "period": {
     "today": "2026-12-01",
@@ -20,8 +20,8 @@
     "movedForwardThisMonth": 0,
     "triageClearedThisWeek": 0,
     "triageClearedThisMonth": 0,
-    "triage": 7,
-    "pending": 14,
+    "triage": 8,
+    "pending": 15,
     "inProgress": 0,
     "blockedWaiting": 7
   },
@@ -388,7 +388,7 @@
   "lists": {
     "triage": {
       "name": "Triage",
-      "openCards": 7
+      "openCards": 8
     },
     "toDoOrdered": {
       "name": "To Do - Ordered",
@@ -396,7 +396,7 @@
     },
     "today": {
       "name": "Today",
-      "openCards": 2
+      "openCards": 3
     },
     "inProgress": {
       "name": "In Progress",
