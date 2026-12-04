@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-04T15:17:32.511Z",
+  "generatedAt": "2026-12-04T18:17:13.839Z",
   "timeZone": "Europe/London",
   "period": {
     "today": "2026-12-04",
@@ -20,7 +20,7 @@
     "movedForwardThisMonth": 2,
     "triageClearedThisWeek": 1,
     "triageClearedThisMonth": 1,
-    "triage": 7,
+    "triage": 8,
     "pending": 13,
     "inProgress": 1,
     "blockedWaiting": 6
@@ -388,7 +388,7 @@
   "lists": {
     "triage": {
       "name": "Triage",
-      "openCards": 7
+      "openCards": 8
     },
     "toDoOrdered": {
       "name": "To Do - Ordered",
