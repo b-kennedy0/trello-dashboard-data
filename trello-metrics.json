@@ -1,12 +1,12 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-04T18:17:13.839Z",
+  "generatedAt": "2026-12-07T09:18:07.089Z",
   "timeZone": "Europe/London",
   "period": {
-    "today": "2026-12-04",
+    "today": "2026-12-07",
     "weekStartsOn": "Monday",
-    "weekStart": "2026-11-30",
-    "weekEnd": "2026-12-06",
+    "weekStart": "2026-12-07",
+    "weekEnd": "2026-12-13",
     "monthStart": "2026-12-01",
     "monthEnd": "2026-12-31",
     "previousMonth": "2026-11"
@@ -14,11 +14,11 @@
   "counts": {
     "completedToday": 0,
     "movedForwardToday": 0,
-    "completedThisWeek": 5,
+    "completedThisWeek": 0,
     "completedThisMonth": 5,
-    "movedForwardThisWeek": 2,
+    "movedForwardThisWeek": 0,
     "movedForwardThisMonth": 2,
-    "triageClearedThisWeek": 1,
+    "triageClearedThisWeek": 0,
     "triageClearedThisMonth": 1,
     "triage": 8,
     "pending": 13,
@@ -28,27 +28,27 @@
   "trends": {
     "completedByDay": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-07",
         "label": "Mon",
         "count": 0
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-08",
         "label": "Tue",
-        "count": 3
+        "count": 0
       },
       {
-        "date": "2026-12-02",
+        "date": "2026-12-09",
         "label": "Wed",
-        "count": 2
+        "count": 0
       },
       {
-        "date": "2026-12-03",
+        "date": "2026-12-10",
         "label": "Thu",
         "count": 0
       },
       {
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "label": "Fri",
         "count": 0
       }
