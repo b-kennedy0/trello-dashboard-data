@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-08T12:18:00.241Z",
+  "generatedAt": "2026-12-08T15:29:45.704Z",
   "timeZone": "Europe/London",
   "period": {
     "today": "2026-12-08",
@@ -12,17 +12,17 @@
     "previousMonth": "2026-11"
   },
   "counts": {
-    "completedToday": 0,
+    "completedToday": 3,
     "movedForwardToday": 1,
-    "completedThisWeek": 0,
-    "completedThisMonth": 5,
+    "completedThisWeek": 3,
+    "completedThisMonth": 8,
     "movedForwardThisWeek": 2,
     "movedForwardThisMonth": 4,
     "triageClearedThisWeek": 1,
     "triageClearedThisMonth": 2,
     "triage": 8,
-    "pending": 15,
-    "inProgress": 4,
+    "pending": 14,
+    "inProgress": 2,
     "blockedWaiting": 6
   },
   "trends": {
@@ -35,7 +35,7 @@
       {
         "date": "2026-12-08",
         "label": "Tue",
-        "count": 0
+        "count": 3
       },
       {
         "date": "2026-12-09",
@@ -92,7 +92,7 @@
       {
         "date": "2026-12-08",
         "label": "8",
-        "count": 0
+        "count": 3
       },
       {
         "date": "2026-12-09",
@@ -280,7 +280,7 @@
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 5,
+        "count": 8,
         "state": "current"
       }
     ]
@@ -379,7 +379,7 @@
       },
       {
         "month": "2026-12",
-        "done": 5,
+        "done": 8,
         "progressed": 4,
         "triaged": 2
       }
@@ -396,11 +396,11 @@
     },
     "today": {
       "name": "Today",
-      "openCards": 5
+      "openCards": 4
     },
     "inProgress": {
       "name": "In Progress",
-      "openCards": 6
+      "openCards": 4
     },
     "blockedWaiting": {
       "name": "Waiting/Blocked/Repeat",
@@ -408,7 +408,7 @@
     },
     "done": {
       "name": "Done",
-      "openCards": 2
+      "openCards": 5
     }
   }
 }
