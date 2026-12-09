@@ -1,9 +1,9 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-08T18:17:16.242Z",
+  "generatedAt": "2026-12-09T09:17:19.814Z",
   "timeZone": "Europe/London",
   "period": {
-    "today": "2026-12-08",
+    "today": "2026-12-09",
     "weekStartsOn": "Monday",
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
@@ -12,8 +12,8 @@
     "previousMonth": "2026-11"
   },
   "counts": {
-    "completedToday": 3,
-    "movedForwardToday": 1,
+    "completedToday": 0,
+    "movedForwardToday": 0,
     "completedThisWeek": 3,
     "completedThisMonth": 8,
     "movedForwardThisWeek": 2,
