@@ -1,9 +1,9 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-10T18:17:15.380Z",
+  "generatedAt": "2026-12-11T09:17:13.498Z",
   "timeZone": "Europe/London",
   "period": {
-    "today": "2026-12-10",
+    "today": "2026-12-11",
     "weekStartsOn": "Monday",
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
@@ -12,15 +12,15 @@
     "previousMonth": "2026-11"
   },
   "counts": {
-    "completedToday": 3,
-    "movedForwardToday": 2,
+    "completedToday": 0,
+    "movedForwardToday": 0,
     "completedThisWeek": 7,
     "completedThisMonth": 12,
     "movedForwardThisWeek": 6,
     "movedForwardThisMonth": 8,
     "triageClearedThisWeek": 2,
     "triageClearedThisMonth": 3,
-    "triage": 7,
+    "triage": 8,
     "pending": 15,
     "inProgress": 4,
     "blockedWaiting": 6
@@ -388,7 +388,7 @@
   "lists": {
     "triage": {
       "name": "Triage",
-      "openCards": 7
+      "openCards": 8
     },
     "toDoOrdered": {
       "name": "To Do - Ordered",
