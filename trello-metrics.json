@@ -1,56 +1,56 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-11T18:17:13.128Z",
+  "generatedAt": "2026-12-14T09:17:37.148Z",
   "timeZone": "Europe/London",
   "period": {
-    "today": "2026-12-11",
+    "today": "2026-12-14",
     "weekStartsOn": "Monday",
-    "weekStart": "2026-12-07",
-    "weekEnd": "2026-12-13",
+    "weekStart": "2026-12-14",
+    "weekEnd": "2026-12-20",
     "monthStart": "2026-12-01",
     "monthEnd": "2026-12-31",
     "previousMonth": "2026-11"
   },
   "counts": {
-    "completedToday": 1,
+    "completedToday": 2,
     "movedForwardToday": 0,
-    "completedThisWeek": 8,
-    "completedThisMonth": 13,
-    "movedForwardThisWeek": 6,
-    "movedForwardThisMonth": 8,
-    "triageClearedThisWeek": 2,
-    "triageClearedThisMonth": 3,
-    "triage": 8,
-    "pending": 17,
-    "inProgress": 8,
-    "blockedWaiting": 6
+    "completedThisWeek": 2,
+    "completedThisMonth": 23,
+    "movedForwardThisWeek": 0,
+    "movedForwardThisMonth": 11,
+    "triageClearedThisWeek": 1,
+    "triageClearedThisMonth": 5,
+    "triage": 6,
+    "pending": 21,
+    "inProgress": 2,
+    "blockedWaiting": 4
   },
   "trends": {
     "completedByDay": [
       {
-        "date": "2026-12-07",
+        "date": "2026-12-14",
         "label": "Mon",
+        "count": 2
+      },
+      {
+        "date": "2026-12-15",
+        "label": "Tue",
         "count": 0
       },
       {
-        "date": "2026-12-08",
-        "label": "Tue",
-        "count": 3
-      },
-      {
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "label": "Wed",
-        "count": 1
+        "count": 0
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-17",
         "label": "Thu",
-        "count": 3
+        "count": 0
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "label": "Fri",
-        "count": 1
+        "count": 0
       }
     ],
     "completedByMonthDay": [
@@ -112,17 +112,17 @@
       {
         "date": "2026-12-12",
         "label": "12",
-        "count": 0
+        "count": 5
       },
       {
         "date": "2026-12-13",
         "label": "13",
-        "count": 0
+        "count": 3
       },
       {
         "date": "2026-12-14",
         "label": "14",
-        "count": 0
+        "count": 2
       },
       {
         "date": "2026-12-15",
@@ -280,7 +280,7 @@
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 13,
+        "count": 23,
         "state": "current"
       }
     ]
@@ -379,36 +379,36 @@
       },
       {
         "month": "2026-12",
-        "done": 13,
-        "progressed": 8,
-        "triaged": 3
+        "done": 23,
+        "progressed": 11,
+        "triaged": 5
       }
     ]
   },
   "lists": {
     "triage": {
       "name": "Triage",
-      "openCards": 8
+      "openCards": 6
     },
     "toDoOrdered": {
       "name": "To Do - Ordered",
-      "openCards": 9
+      "openCards": 19
     },
     "today": {
       "name": "Today",
-      "openCards": 6
+      "openCards": 2
     },
     "inProgress": {
       "name": "In Progress",
-      "openCards": 10
+      "openCards": 4
     },
     "blockedWaiting": {
       "name": "Waiting/Blocked/Repeat",
-      "openCards": 6
+      "openCards": 4
     },
     "done": {
       "name": "Done",
-      "openCards": 10
+      "openCards": 20
     }
   }
 }
