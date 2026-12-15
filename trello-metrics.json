@@ -1,9 +1,9 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-14T18:17:14.338Z",
+  "generatedAt": "2026-12-15T09:17:43.052Z",
   "timeZone": "Europe/London",
   "period": {
-    "today": "2026-12-14",
+    "today": "2026-12-15",
     "weekStartsOn": "Monday",
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
@@ -12,10 +12,10 @@
     "previousMonth": "2026-11"
   },
   "counts": {
-    "completedToday": 2,
+    "completedToday": 1,
     "movedForwardToday": 0,
-    "completedThisWeek": 2,
-    "completedThisMonth": 23,
+    "completedThisWeek": 3,
+    "completedThisMonth": 24,
     "movedForwardThisWeek": 0,
     "movedForwardThisMonth": 11,
     "triageClearedThisWeek": 1,
@@ -35,7 +35,7 @@
       {
         "date": "2026-12-15",
         "label": "Tue",
-        "count": 0
+        "count": 1
       },
       {
         "date": "2026-12-16",
@@ -127,7 +127,7 @@
       {
         "date": "2026-12-15",
         "label": "15",
-        "count": 0
+        "count": 1
       },
       {
         "date": "2026-12-16",
@@ -280,7 +280,7 @@
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 23,
+        "count": 24,
         "state": "current"
       }
     ]
@@ -379,7 +379,7 @@
       },
       {
         "month": "2026-12",
-        "done": 23,
+        "done": 24,
         "progressed": 11,
         "triaged": 5
       }
@@ -408,7 +408,7 @@
     },
     "done": {
       "name": "Done",
-      "openCards": 20
+      "openCards": 21
     }
   }
 }
