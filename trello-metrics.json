@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-16T09:17:32.397Z",
+  "generatedAt": "2026-12-16T12:17:17.044Z",
   "timeZone": "Europe/London",
   "period": {
     "today": "2026-12-16",
@@ -12,17 +12,17 @@
     "previousMonth": "2026-11"
   },
   "counts": {
-    "completedToday": 0,
-    "movedForwardToday": 0,
-    "completedThisWeek": 6,
-    "completedThisMonth": 27,
-    "movedForwardThisWeek": 3,
-    "movedForwardThisMonth": 14,
+    "completedToday": 2,
+    "movedForwardToday": 4,
+    "completedThisWeek": 8,
+    "completedThisMonth": 29,
+    "movedForwardThisWeek": 7,
+    "movedForwardThisMonth": 18,
     "triageClearedThisWeek": 1,
     "triageClearedThisMonth": 5,
     "triage": 6,
-    "pending": 23,
-    "inProgress": 0,
+    "pending": 19,
+    "inProgress": 2,
     "blockedWaiting": 4
   },
   "trends": {
@@ -40,7 +40,7 @@
       {
         "date": "2026-12-16",
         "label": "Wed",
-        "count": 0
+        "count": 2
       },
       {
         "date": "2026-12-17",
@@ -132,7 +132,7 @@
       {
         "date": "2026-12-16",
         "label": "16",
-        "count": 0
+        "count": 2
       },
       {
         "date": "2026-12-17",
@@ -280,7 +280,7 @@
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 27,
+        "count": 29,
         "state": "current"
       }
     ]
@@ -379,8 +379,8 @@
       },
       {
         "month": "2026-12",
-        "done": 27,
-        "progressed": 14,
+        "done": 29,
+        "progressed": 18,
         "triaged": 5
       }
     ]
@@ -396,11 +396,11 @@
     },
     "today": {
       "name": "Today",
-      "openCards": 5
+      "openCards": 1
     },
     "inProgress": {
       "name": "In Progress",
-      "openCards": 2
+      "openCards": 4
     },
     "blockedWaiting": {
       "name": "Waiting/Blocked/Repeat",
@@ -408,7 +408,7 @@
     },
     "done": {
       "name": "Done",
-      "openCards": 24
+      "openCards": 26
     }
   }
 }
