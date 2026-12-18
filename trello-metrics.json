@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-18T15:17:24.255Z",
+  "generatedAt": "2026-12-18T18:17:22.605Z",
   "timeZone": "Europe/London",
   "period": {
     "today": "2026-12-18",
@@ -12,17 +12,17 @@
     "previousMonth": "2026-11"
   },
   "counts": {
-    "completedToday": 0,
-    "movedForwardToday": 0,
-    "completedThisWeek": 8,
-    "completedThisMonth": 29,
-    "movedForwardThisWeek": 7,
-    "movedForwardThisMonth": 18,
+    "completedToday": 4,
+    "movedForwardToday": 2,
+    "completedThisWeek": 12,
+    "completedThisMonth": 33,
+    "movedForwardThisWeek": 9,
+    "movedForwardThisMonth": 20,
     "triageClearedThisWeek": 1,
     "triageClearedThisMonth": 5,
     "triage": 6,
-    "pending": 19,
-    "inProgress": 3,
+    "pending": 17,
+    "inProgress": 1,
     "blockedWaiting": 4
   },
   "trends": {
@@ -50,7 +50,7 @@
       {
         "date": "2026-12-18",
         "label": "Fri",
-        "count": 0
+        "count": 4
       }
     ],
     "completedByMonthDay": [
@@ -142,7 +142,7 @@
       {
         "date": "2026-12-18",
         "label": "18",
-        "count": 0
+        "count": 4
       },
       {
         "date": "2026-12-19",
@@ -280,7 +280,7 @@
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 29,
+        "count": 33,
         "state": "current"
       }
     ]
@@ -379,8 +379,8 @@
       },
       {
         "month": "2026-12",
-        "done": 29,
-        "progressed": 18,
+        "done": 33,
+        "progressed": 20,
         "triaged": 5
       }
     ]
@@ -392,15 +392,15 @@
     },
     "toDoOrdered": {
       "name": "To Do - Ordered",
-      "openCards": 17
+      "openCards": 14
     },
     "today": {
       "name": "Today",
-      "openCards": 1
+      "openCards": 3
     },
     "inProgress": {
       "name": "In Progress",
-      "openCards": 5
+      "openCards": 3
     },
     "blockedWaiting": {
       "name": "Waiting/Blocked/Repeat",
@@ -408,7 +408,7 @@
     },
     "done": {
       "name": "Done",
-      "openCards": 26
+      "openCards": 30
     }
   }
 }
