@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-21T15:17:32.035Z",
+  "generatedAt": "2026-12-21T18:17:36.774Z",
   "timeZone": "Europe/London",
   "period": {
     "today": "2026-12-21",
@@ -12,16 +12,16 @@
     "previousMonth": "2026-11"
   },
   "counts": {
-    "completedToday": 2,
-    "movedForwardToday": 0,
-    "completedThisWeek": 2,
-    "completedThisMonth": 35,
-    "movedForwardThisWeek": 0,
-    "movedForwardThisMonth": 20,
-    "triageClearedThisWeek": 0,
-    "triageClearedThisMonth": 5,
-    "triage": 7,
-    "pending": 15,
+    "completedToday": 5,
+    "movedForwardToday": 7,
+    "completedThisWeek": 5,
+    "completedThisMonth": 38,
+    "movedForwardThisWeek": 7,
+    "movedForwardThisMonth": 27,
+    "triageClearedThisWeek": 2,
+    "triageClearedThisMonth": 7,
+    "triage": 5,
+    "pending": 17,
     "inProgress": 1,
     "blockedWaiting": 4
   },
@@ -30,7 +30,7 @@
       {
         "date": "2026-12-21",
         "label": "Mon",
-        "count": 2
+        "count": 5
       },
       {
         "date": "2026-12-22",
@@ -157,7 +157,7 @@
       {
         "date": "2026-12-21",
         "label": "21",
-        "count": 2
+        "count": 5
       },
       {
         "date": "2026-12-22",
@@ -280,7 +280,7 @@
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 35,
+        "count": 38,
         "state": "current"
       }
     ]
@@ -379,24 +379,24 @@
       },
       {
         "month": "2026-12",
-        "done": 35,
-        "progressed": 20,
-        "triaged": 5
+        "done": 38,
+        "progressed": 27,
+        "triaged": 7
       }
     ]
   },
   "lists": {
     "triage": {
       "name": "Triage",
-      "openCards": 7
+      "openCards": 5
     },
     "toDoOrdered": {
       "name": "To Do - Ordered",
-      "openCards": 12
+      "openCards": 11
     },
     "today": {
       "name": "Today",
-      "openCards": 2
+      "openCards": 4
     },
     "inProgress": {
       "name": "In Progress",
@@ -408,7 +408,7 @@
     },
     "done": {
       "name": "Done",
-      "openCards": 32
+      "openCards": 3
     }
   }
 }
