@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-22T12:17:38.569Z",
+  "generatedAt": "2026-12-22T15:17:27.597Z",
   "timeZone": "Europe/London",
   "period": {
     "today": "2026-12-22",
@@ -21,7 +21,7 @@
     "triageClearedThisWeek": 2,
     "triageClearedThisMonth": 7,
     "triage": 5,
-    "pending": 18,
+    "pending": 19,
     "inProgress": 2,
     "blockedWaiting": 4
   },
@@ -396,7 +396,7 @@
     },
     "today": {
       "name": "Today",
-      "openCards": 5
+      "openCards": 6
     },
     "inProgress": {
       "name": "In Progress",
