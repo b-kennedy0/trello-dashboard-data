@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-22T15:17:27.597Z",
+  "generatedAt": "2026-12-22T18:17:17.655Z",
   "timeZone": "Europe/London",
   "period": {
     "today": "2026-12-22",
@@ -12,18 +12,18 @@
     "previousMonth": "2026-11"
   },
   "counts": {
-    "completedToday": 0,
-    "movedForwardToday": 0,
-    "completedThisWeek": 5,
-    "completedThisMonth": 38,
-    "movedForwardThisWeek": 8,
-    "movedForwardThisMonth": 28,
-    "triageClearedThisWeek": 2,
-    "triageClearedThisMonth": 7,
-    "triage": 5,
-    "pending": 19,
+    "completedToday": 5,
+    "movedForwardToday": 8,
+    "completedThisWeek": 10,
+    "completedThisMonth": 43,
+    "movedForwardThisWeek": 16,
+    "movedForwardThisMonth": 36,
+    "triageClearedThisWeek": 7,
+    "triageClearedThisMonth": 12,
+    "triage": 0,
+    "pending": 22,
     "inProgress": 2,
-    "blockedWaiting": 4
+    "blockedWaiting": 5
   },
   "trends": {
     "completedByDay": [
@@ -35,7 +35,7 @@
       {
         "date": "2026-12-22",
         "label": "Tue",
-        "count": 0
+        "count": 5
       },
       {
         "date": "2026-12-23",
@@ -162,7 +162,7 @@
       {
         "date": "2026-12-22",
         "label": "22",
-        "count": 0
+        "count": 5
       },
       {
         "date": "2026-12-23",
@@ -280,7 +280,7 @@
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 38,
+        "count": 43,
         "state": "current"
       }
     ]
@@ -379,24 +379,24 @@
       },
       {
         "month": "2026-12",
-        "done": 38,
-        "progressed": 28,
-        "triaged": 7
+        "done": 43,
+        "progressed": 36,
+        "triaged": 12
       }
     ]
   },
   "lists": {
     "triage": {
       "name": "Triage",
-      "openCards": 5
+      "openCards": 0
     },
     "toDoOrdered": {
       "name": "To Do - Ordered",
-      "openCards": 11
+      "openCards": 12
     },
     "today": {
       "name": "Today",
-      "openCards": 6
+      "openCards": 3
     },
     "inProgress": {
       "name": "In Progress",
@@ -404,11 +404,11 @@
     },
     "blockedWaiting": {
       "name": "Waiting/Blocked/Repeat",
-      "openCards": 4
+      "openCards": 5
     },
     "done": {
       "name": "Done",
-      "openCards": 3
+      "openCards": 0
     }
   }
 }
