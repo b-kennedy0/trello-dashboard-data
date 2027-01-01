@@ -1,25 +1,25 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-31T18:17:14.326Z",
+  "generatedAt": "2027-01-01T09:17:10.917Z",
   "timeZone": "Europe/London",
   "period": {
-    "today": "2026-12-31",
+    "today": "2027-01-01",
     "weekStartsOn": "Monday",
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "monthStart": "2026-12-01",
-    "monthEnd": "2026-12-31",
-    "previousMonth": "2026-11"
+    "monthStart": "2027-01-01",
+    "monthEnd": "2027-01-31",
+    "previousMonth": "2026-12"
   },
   "counts": {
     "completedToday": 0,
     "movedForwardToday": 0,
     "completedThisWeek": 0,
-    "completedThisMonth": 44,
+    "completedThisMonth": 0,
     "movedForwardThisWeek": 0,
-    "movedForwardThisMonth": 39,
+    "movedForwardThisMonth": 0,
     "triageClearedThisWeek": 0,
-    "triageClearedThisMonth": 12,
+    "triageClearedThisMonth": 0,
     "triage": 0,
     "pending": 19,
     "inProgress": 4,
@@ -55,233 +55,233 @@
     ],
     "completedByMonthDay": [
       {
-        "date": "2026-12-01",
+        "date": "2027-01-01",
         "label": "1",
-        "count": 3
+        "count": 0
       },
       {
-        "date": "2026-12-02",
+        "date": "2027-01-02",
         "label": "2",
-        "count": 2
+        "count": 0
       },
       {
-        "date": "2026-12-03",
+        "date": "2027-01-03",
         "label": "3",
         "count": 0
       },
       {
-        "date": "2026-12-04",
+        "date": "2027-01-04",
         "label": "4",
         "count": 0
       },
       {
-        "date": "2026-12-05",
+        "date": "2027-01-05",
         "label": "5",
         "count": 0
       },
       {
-        "date": "2026-12-06",
+        "date": "2027-01-06",
         "label": "6",
         "count": 0
       },
       {
-        "date": "2026-12-07",
+        "date": "2027-01-07",
         "label": "7",
         "count": 0
       },
       {
-        "date": "2026-12-08",
+        "date": "2027-01-08",
         "label": "8",
-        "count": 3
+        "count": 0
       },
       {
-        "date": "2026-12-09",
+        "date": "2027-01-09",
         "label": "9",
-        "count": 1
+        "count": 0
       },
       {
-        "date": "2026-12-10",
+        "date": "2027-01-10",
         "label": "10",
-        "count": 3
+        "count": 0
       },
       {
-        "date": "2026-12-11",
+        "date": "2027-01-11",
         "label": "11",
-        "count": 1
+        "count": 0
       },
       {
-        "date": "2026-12-12",
+        "date": "2027-01-12",
         "label": "12",
-        "count": 5
+        "count": 0
       },
       {
-        "date": "2026-12-13",
+        "date": "2027-01-13",
         "label": "13",
-        "count": 3
+        "count": 0
       },
       {
-        "date": "2026-12-14",
+        "date": "2027-01-14",
         "label": "14",
-        "count": 2
+        "count": 0
       },
       {
-        "date": "2026-12-15",
+        "date": "2027-01-15",
         "label": "15",
-        "count": 4
+        "count": 0
       },
       {
-        "date": "2026-12-16",
+        "date": "2027-01-16",
         "label": "16",
-        "count": 2
+        "count": 0
       },
       {
-        "date": "2026-12-17",
+        "date": "2027-01-17",
         "label": "17",
         "count": 0
       },
       {
-        "date": "2026-12-18",
+        "date": "2027-01-18",
         "label": "18",
-        "count": 4
+        "count": 0
       },
       {
-        "date": "2026-12-19",
+        "date": "2027-01-19",
         "label": "19",
         "count": 0
       },
       {
-        "date": "2026-12-20",
+        "date": "2027-01-20",
         "label": "20",
         "count": 0
       },
       {
-        "date": "2026-12-21",
+        "date": "2027-01-21",
         "label": "21",
-        "count": 5
+        "count": 0
       },
       {
-        "date": "2026-12-22",
+        "date": "2027-01-22",
         "label": "22",
-        "count": 6
+        "count": 0
       },
       {
-        "date": "2026-12-23",
+        "date": "2027-01-23",
         "label": "23",
         "count": 0
       },
       {
-        "date": "2026-12-24",
+        "date": "2027-01-24",
         "label": "24",
         "count": 0
       },
       {
-        "date": "2026-12-25",
+        "date": "2027-01-25",
         "label": "25",
         "count": 0
       },
       {
-        "date": "2026-12-26",
+        "date": "2027-01-26",
         "label": "26",
         "count": 0
       },
       {
-        "date": "2026-12-27",
+        "date": "2027-01-27",
         "label": "27",
         "count": 0
       },
       {
-        "date": "2026-12-28",
+        "date": "2027-01-28",
         "label": "28",
         "count": 0
       },
       {
-        "date": "2026-12-29",
+        "date": "2027-01-29",
         "label": "29",
         "count": 0
       },
       {
-        "date": "2026-12-30",
+        "date": "2027-01-30",
         "label": "30",
         "count": 0
       },
       {
-        "date": "2026-12-31",
+        "date": "2027-01-31",
         "label": "31",
         "count": 0
       }
     ],
     "completedByYearMonth": [
       {
-        "month": "2026-01",
+        "month": "2027-01",
         "label": "Jan",
-        "count": 15,
-        "state": "past"
-      },
-      {
-        "month": "2026-02",
-        "label": "Feb",
-        "count": 43,
-        "state": "past"
-      },
-      {
-        "month": "2026-03",
-        "label": "Mar",
-        "count": 26,
-        "state": "past"
-      },
-      {
-        "month": "2026-04",
-        "label": "Apr",
-        "count": 47,
-        "state": "past"
-      },
-      {
-        "month": "2026-05",
-        "label": "May",
-        "count": 28,
-        "state": "past"
-      },
-      {
-        "month": "2026-06",
-        "label": "Jun",
-        "count": 23,
-        "state": "past"
-      },
-      {
-        "month": "2026-07",
-        "label": "Jul",
-        "count": 21,
-        "state": "past"
-      },
-      {
-        "month": "2026-08",
-        "label": "Aug",
-        "count": 32,
-        "state": "past"
-      },
-      {
-        "month": "2026-09",
-        "label": "Sep",
-        "count": 54,
-        "state": "past"
-      },
-      {
-        "month": "2026-10",
-        "label": "Oct",
-        "count": 55,
-        "state": "past"
-      },
-      {
-        "month": "2026-11",
-        "label": "Nov",
-        "count": 50,
-        "state": "past"
-      },
-      {
-        "month": "2026-12",
-        "label": "Dec",
-        "count": 44,
+        "count": 0,
         "state": "current"
+      },
+      {
+        "month": "2027-02",
+        "label": "Feb",
+        "count": 0,
+        "state": "future"
+      },
+      {
+        "month": "2027-03",
+        "label": "Mar",
+        "count": 0,
+        "state": "future"
+      },
+      {
+        "month": "2027-04",
+        "label": "Apr",
+        "count": 0,
+        "state": "future"
+      },
+      {
+        "month": "2027-05",
+        "label": "May",
+        "count": 0,
+        "state": "future"
+      },
+      {
+        "month": "2027-06",
+        "label": "Jun",
+        "count": 0,
+        "state": "future"
+      },
+      {
+        "month": "2027-07",
+        "label": "Jul",
+        "count": 0,
+        "state": "future"
+      },
+      {
+        "month": "2027-08",
+        "label": "Aug",
+        "count": 0,
+        "state": "future"
+      },
+      {
+        "month": "2027-09",
+        "label": "Sep",
+        "count": 0,
+        "state": "future"
+      },
+      {
+        "month": "2027-10",
+        "label": "Oct",
+        "count": 0,
+        "state": "future"
+      },
+      {
+        "month": "2027-11",
+        "label": "Nov",
+        "count": 0,
+        "state": "future"
+      },
+      {
+        "month": "2027-12",
+        "label": "Dec",
+        "count": 0,
+        "state": "future"
       }
     ]
   },
@@ -382,6 +382,12 @@
         "done": 44,
         "progressed": 39,
         "triaged": 12
+      },
+      {
+        "month": "2027-01",
+        "done": 0,
+        "progressed": 0,
+        "triaged": 0
       }
     ]
   },
